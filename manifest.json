@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "ContextSwitch",
+  "version": "1.0",
+  "description": "Instantly save, group, and restore your browser workspaces to eliminate tab chaos.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "tabGroups"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
